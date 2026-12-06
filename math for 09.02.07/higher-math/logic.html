@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Математическая логика | ИСИП 09.02.07</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <span class="specialty">Специальность 09.02.07 «Информационные системы и программирование»</span>
+      <span>Математическая логика</span>
+    </div>
+    <div class="nav-wrapper container">
+      <div class="logo"><a href="../../index.html">MATH<span>.ISIP</span></a></div>
+      <nav class="nav-links">
+        <a href="../../index.html">Главная</a>
+        <a href="../grades/index.html">Школьный курс</a>
+        <a href="index.html">Высшая математика</a>
+        <a href="discrete-math.html">Дискретная математика</a>
+        <a href="linear-algebra.html">Линейная алгебра</a>
+        <a href="calculus.html">Математический анализ</a>
+        <a href="probability.html">Теория вероятностей</a>
+        <a href="logic.html">Математическая логика</a>
+      </nav>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="lesson-header">
+        <h1>Математическая логика и булева алгебра</h1>
+        <div class="lesson-meta">
+          <span>Высшая математика</span>
+          <span>Логические функции и схемы</span>
+          <span>ИСИП 09.02.07</span>
+        </div>
+      </div>
+
+      <div class="lesson-content">
+        <aside class="sidebar">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#basics" class="active">Логические операции</a></li>
+            <li><a href="#normal">Нормальные формы</a></li>
+            <li><a href="#minimization">Минимизация функций</a></li>
+            <li><a href="#applications">Применение в программировании</a></li>
+          </ul>
+        </aside>
+
+        <div class="main-lesson">
+          <h2 id="basics">1. Логические операции</h2>
+          <p>Булева алгебра изучает функции от логических переменных, принимающих значения 0 (ложь) или 1 (истина).</p>
+          <div class="theorem-box">
+            <h4>Базовые операции</h4>
+            <div class="math-block">
+              ¬A — отрицание (НЕ) &nbsp;&nbsp;&nbsp; A ∧ B — конъюнкция (И) &nbsp;&nbsp;&nbsp; A ∨ B — дизъюнкция (ИЛИ) &nbsp;&nbsp;&nbsp; A ⊕ B — исключающее ИЛИ
+            </div>
+          </div>
+          <div class="math-block">
+            Таблица истинности для A ⊕ B: &nbsp;&nbsp; 0⊕0=0 &nbsp;&nbsp; 0⊕1=1 &nbsp;&nbsp; 1⊕0=1 &nbsp;&nbsp; 1⊕1=0
+          </div>
+
+          <h2 id="normal">2. Нормальные формы</h2>
+          <p>Логические функции представляют в стандартных формах для анализа и реализации.</p>
+          <div class="theorem-box">
+            <h4>ДНФ (двухчленная нормальная форма)</h4>
+            <p>Сумма конъюнкций (СКНФ — сумма дизъюнкций).</p>
+          </div>
+          <div class="math-block">
+            f(A,B,C) = A∧B∧¬C ∨ ¬A∧B∧C  (пример ДНФ)
+          </div>
+
+          <h2 id="minimization">3. Минимизация логических функций</h2>
+          <p>Снижение числа операций и элементов в логической схеме.</p>
+          <ul>
+            <td>Метод булевых тождеств</td>
+            <li>Карты Карно (Карно-диаграммы)</li>
+            <li>Метод Квайна-Мак-Класки</li>
+          </ul>
+          <div class="example-box">
+            <h4>Пример упрощения</h4>
+            <p>A∧B ∨ A∧¬B = A∧(B ∨ ¬B) = A∧1 = A</p>
+          </div>
+
+          <h2 id="applications">4. Где используется логика программистом</h2>
+          <ul>
+            <li><strong>Условия в коде:</strong> if (A && B) — это конъюнкция, if (A || B) — дизъюнкция.</li>
+            <li><strong>Циклы:</strong> логические выражения управления повторением.</li>
+            <li><strong>Базы данных:</strong> SQL-запросы с WHERE — логические условия.</li>
+            <li><strong>Компиляторы:</strong> оптимизация логических выражений.</li>
+            <li><strong>Цифровые схемы:</strong> проектирование процессоров и логических вентилей.</li>
+            <li><strong>Искусственный интеллект:</strong> логический вывод и экспертные системы.</li>
+          </ul>
+
+          <div class="footer-note">
+            <p><strong>Для ИСИП 09.02.07:</strong> математическая логика — фундамент программирования. Понимание булевой алгебры помогает писать чистый, эффективный и безошибочный код.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="text-align:center;">
+        &copy; 2026 MATH.ISIP. Математическая логика для ИСИП 09.02.07.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

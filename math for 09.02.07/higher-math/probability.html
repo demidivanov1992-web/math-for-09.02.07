@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Теория вероятностей | ИСИП 09.02.07</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <span class="specialty">Специальность 09.02.07 «Информационные системы и программирование»</span>
+      <span>Теория вероятностей и статистика</span>
+    </div>
+    <div class="nav-wrapper container">
+      <div class="logo"><a href="../../index.html">MATH<span>.ISIP</span></a></div>
+      <nav class="nav-links">
+        <a href="../../index.html">Главная</a>
+        <a href="../grades/index.html">Школьный курс</a>
+        <a href="index.html">Высшая математика</a>
+        <a href="discrete-math.html">Дискретная математика</a>
+        <a href="linear-algebra.html">Линейная алгебра</a>
+        <a href="calculus.html">Математический анализ</a>
+        <a href="probability.html">Теория вероятностей</a>
+        <a href="logic.html">Математическая логика</a>
+      </nav>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="lesson-header">
+        <h1>Теория вероятностей и математическая статистика</h1>
+        <div class="lesson-meta">
+          <span>Высшая математика</span>
+          <span>Случайные события, распределения</span>
+          <span>ИСИП 09.02.07</span>
+        </div>
+      </div>
+
+      <div class="lesson-content">
+        <aside class="sidebar">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#basics" class="active">Основы вероятности</a></li>
+            <li><a href="#cond">Условная вероятность</a></li>
+            <li><a href="#bayes">Теорема Байеса</a></li>
+            <li><a href="#random">Случайные величины</a></li>
+            <li><a href="#stats">Статистика</a></li>
+            <li><a href="#applications">Применение в ИТ</a></li>
+          </ul>
+        </aside>
+
+        <div class="main-lesson">
+          <h2 id="basics">1. Основы теории вероятностей</h2>
+          <p>Вероятность события — мера возможности его наступления. От 0 (невозможно) до 1 (верно).</p>
+          <div class="math-block">
+            P(A) = k / n &nbsp;&nbsp;&nbsp; k — количество благоприятных исходов, n — всего равнореализуемых исходов
+          </div>
+          <div class="example-box">
+            <h4>Пример</h4>
+            <p>Вероятность выпадения орла при броске монеты: P = 1/2 = 0,5</p>
+            <p>Вероятность выпадения 6 на игральном кубике: P = 1/6 ≈ 0,167</p>
+          </div>
+          <div class="theorem-box">
+            <h4>Формула сложения вероятностей</h4>
+            <div class="math-block">
+              P(A ∪ B) = P(A) + P(B) - P(A ∩ B)
+            </div>
+          </div>
+
+          <h2 id="cond">2. Условная вероятность</h2>
+          <p>Вероятность события A при условии, что уже произошло событие B.</p>
+          <div class="math-block">
+            P(A|B) = P(A ∩ B) / P(B) &nbsp;&nbsp;&nbsp; (P(B) > 0)
+          </div>
+
+          <h2 id="bayes">3. Теорема Байеса</h2>
+          <p>Позволяет пересчитать вероятность гипотезы с учётом новых данных.</p>
+          <div class="math-block">
+            P(Hᵢ|A) = P(A|Hᵢ)·P(Hᵢ) / Σ P(A|Hⱼ)·P(Hⱼ)
+          </div>
+
+          <h2 id="random">4. Случайные величины</h2>
+          <p>Числовое значение, зависящее от исхода случайного эксперимента.</p>
+          <div class="theorem-box">
+            <h4>Математическое ожидание (среднее)</h4>
+            <div class="math-block">
+              M(X) = Σ xᵢ·pᵢ
+            </div>
+          </div>
+          <div class="theorem-box">
+            <h4>Дисперсия</h4>
+            <div class="math-block">
+              D(X) = M((X - M(X))²) = M(X²) - (M(X))²
+            </div>
+          </div>
+
+          <h2 id="stats">5. Математическая статистика</h2>
+          <ul>
+            <li>Сбор и обработка данных</li>
+            <li>Среднее арифметическое, мода, медиана</li>
+            <li>Дисперсия и стандартное отклонение</li>
+            <li>Корреляция и регрессия</li>
+          </ul>
+
+          <h2 id="applications">6. Применение в программировании</h2>
+          <ul>
+            <li><strong>Анализ данных (Data Science):</strong> обработка больших данных, построение моделей.</li>
+            <li><strong>Машинное обучение:</strong> байесовские сети, нативный байес, случайные леса.</li>
+            <li><strong>Тестирование ПО:</strong> статистический анализ багов и надёжности.</li>
+            <li><strong>Криптография:</strong> генерация случайных чисел.</li>
+            <li><strong>Игровая индустрия:</strong> выпадение лута, шанс крита, баланс.</li>
+          </ul>
+
+          <div class="footer-note">
+            <p><strong>Для ИСИП 09.02.07:</strong> вероятность и статистика необходимы для анализа данных, тестирования и разработки интеллектуальных систем.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="text-align:center;">
+        &copy; 2026 MATH.ISIP. Теория вероятностей для ИСИП 09.02.07.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

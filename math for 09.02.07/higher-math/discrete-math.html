@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дискретная математика | ИСИП 09.02.07</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <span class="specialty">Специальность 09.02.07 «Информационные системы и программирование»</span>
+      <span>Дискретная математика</span>
+    </div>
+    <div class="nav-wrapper container">
+      <div class="logo"><a href="../../index.html">MATH<span>.ISIP</span></a></div>
+      <nav class="nav-links">
+        <a href="../../index.html">Главная</a>
+        <a href="../grades/index.html">Школьный курс</a>
+        <a href="index.html">Высшая математика</a>
+        <a href="discrete-math.html">Дискретная математика</a>
+        <a href="linear-algebra.html">Линейная алгебра</a>
+        <a href="calculus.html">Математический анализ</a>
+        <a href="probability.html">Теория вероятностей</a>
+        <a href="logic.html">Математическая логика</a>
+      </nav>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="lesson-header">
+        <h1>Дискретная математика</h1>
+        <div class="lesson-meta">
+          <span>Высшая математика</span>
+          <span>База для программиста</span>
+          <span>ИСИП 09.02.07</span>
+        </div>
+      </div>
+
+      <div class="lesson-content">
+        <aside class="sidebar">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#logic-statements" class="active">Логика высказываний</a></li>
+            <li><a href="#sets">Множества</a></li>
+            <li><a href="#relations">Отношения и функции</a></li>
+            <li><a href="#graphs">Теория графов</a></li>
+            <li><a href="#combinatorics">Комбинаторика</a></li>
+            <li><a href="#algorithms">Сложность алгоритмов</a></li>
+          </ul>
+        </aside>
+
+        <div class="main-lesson">
+          <h2 id="logic-statements">1. Логика высказываний</h2>
+          <p>Высказывание — мысль, которая может быть истинной или ложной. В программировании логика лежит в основе условий <code>if</code>, циклов и булевых переменных.</p>
+
+          <div class="theorem-box">
+            <h4>Логические операции</h4>
+            <p><strong>И (conjunction, ∧)</strong> — истинно, если оба операнда истинны. <strong>ИЛИ (disjunction, ∨)</strong> — истинно, если хотя бы один операнд истин. <strong>НЕ (negation, ¬)</strong> — инвертирует значение.</p>
+          </div>
+
+          <div class="math-block">
+            A ∧ B = 1 только если A = 1 и B = 1 &nbsp;&nbsp;&nbsp; A ∨ B = 0 только если A = 0 и B = 0 &nbsp;&nbsp;&nbsp; ¬A = 1, если A = 0
+          </div>
+
+          <div class="example-box">
+            <h4>Таблица истинности для A ∧ B</h4>
+            <div class="math-block">
+              A | B | A ∧ B &nbsp;&nbsp;&nbsp; 0 | 0 | 0 &nbsp;&nbsp;&nbsp; 0 | 1 | 0 &nbsp;&nbsp;&nbsp; 1 | 0 | 0 &nbsp;&nbsp;&nbsp; 1 | 1 | 1
+            </div>
+          </div>
+
+          <h2 id="sets">2. Множества</h2>
+          <p>Множество — совокупность чётко различимых объектов. Множества используются в базах данных, фильтрации и коллекциях.</p>
+          <div class="math-block">
+            A ∪ B — объединение &nbsp;&nbsp;&nbsp; A ∩ B — пересечение &nbsp;&nbsp;&nbsp; A \ B — разность &nbsp;&nbsp;&nbsp; Aᶜ — дополнение
+          </div>
+          <div class="example-box">
+            <h4>Пример</h4>
+            <p>A = {1, 2, 3}, B = {3, 4, 5} → A ∪ B = {1, 2, 3, 4, 5}, A ∩ B = {3}</p>
+          </div>
+
+          <h2 id="relations">3. Отношения и функции</h2>
+          <p>Функция — соответствие между элементами двух множеств. В программировании это аналогично функции/методу.</p>
+
+          <h2 id="graphs">4. Теория графов</h2>
+          <p>Граф — вершины и рёбра. Используется в соцсетях, навигаторах, сетевом анализе.</p>
+          <div class="math-block">
+            G = (V, E) &nbsp;&nbsp;&nbsp; V — множество вершин, E — множество рёбер
+          </div>
+
+          <h2 id="combinatorics">5. Комбинаторика</h2>
+          <p>Подсчёт количества способов расположения и выбора объектов.</p>
+          <div class="math-block">
+            P(n) = n! &nbsp;&nbsp;&nbsp; A(n,k) = n! / (n-k)! &nbsp;&nbsp;&nbsp; C(n,k) = n! / (k!·(n-k)!)
+          </div>
+
+          <h2 id="algorithms">6. Сложность алгоритмов (O-нотация)</h2>
+          <p>Оценивает время и память работы алгоритма от размера входных данных n.</p>
+          <div class="math-block">
+            O(1) — константное &nbsp;&nbsp;&nbsp; O(log n) — логарифмическое &nbsp;&nbsp;&nbsp; O(n) — линейное &nbsp;&nbsp;&nbsp; O(n²) — квадратичное
+          </div>
+
+          <div class="footer-note">
+            <p><strong>Для ИСИП 09.02.07:</strong> дискретная математика необходима для понимания структур данных, алгоритмов, компиляторов и сетевых протоколов.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="text-align:center;">
+        &copy; 2026 MATH.ISIP. Дискретная математика для ИСИП 09.02.07.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

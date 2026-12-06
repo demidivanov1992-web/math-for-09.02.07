@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Линейная алгебра | ИСИП 09.02.07</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <span class="specialty">Специальность 09.02.07 «Информационные системы и программирование»</span>
+      <span>Линейная алгебра</span>
+    </div>
+    <div class="nav-wrapper container">
+      <div class="logo"><a href="../../index.html">MATH<span>.ISIP</span></a></div>
+      <nav class="nav-links">
+        <a href="../../index.html">Главная</a>
+        <a href="../grades/index.html">Школьный курс</a>
+        <a href="index.html">Высшая математика</a>
+        <a href="discrete-math.html">Дискретная математика</a>
+        <a href="linear-algebra.html">Линейная алгебра</a>
+        <a href="calculus.html">Математический анализ</a>
+        <a href="probability.html">Теория вероятностей</a>
+        <a href="logic.html">Математическая логика</a>
+      </nav>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="lesson-header">
+        <h1>Линейная алгебра</h1>
+        <div class="lesson-meta">
+          <span>Высшая математика</span>
+          <span>Матрицы, векторы, системы уравнений</span>
+          <span>ИСИП 09.02.07</span>
+        </div>
+      </div>
+
+      <div class="lesson-content">
+        <aside class="sidebar">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#vectors" class="active">Векторы</a></li>
+            <li><a href="#matrices">Матрицы</a></li>
+            <li><a href="#determinants">Определители</a></li>
+            <li><a href="#systems">Системы линейных уравнений</a></li>
+            <li><a href="#applications">Применение в ИТ</a></li>
+          </ul>
+        </aside>
+
+        <div class="main-lesson">
+          <h2 id="vectors">1. Векторы</h2>
+          <p>Вектор — направленный отрезок. Имеет длину и направление. Используется в физике, графике, машинном обучении.</p>
+          <div class="math-block">
+            a = (x₁, y₁) &nbsp;&nbsp;&nbsp; b = (x₂, y₂) &nbsp;&nbsp;&nbsp; a + b = (x₁+x₂, y₁+y₂) &nbsp;&nbsp;&nbsp; k·a = (k·x₁, k·y₁)
+          </div>
+          <div class="theorem-box">
+            <h4>Длина вектора</h4>
+            <p>|a| = √(x₁² + y₁²)</p>
+          </div>
+          <div class="theorem-box">
+            <h4>Скалярное произведение</h4>
+            <p>a · b = x₁·x₂ + y₁·y₂ = |a|·|b|·cos(α)</p>
+          </div>
+
+          <h2 id="matrices">2. Матрицы</h2>
+          <p>Матрица — прямоугольная таблица чисел. Основной инструмент линейной алгебры.</p>
+          <div class="math-block">
+            A = [aᵢⱼ] &nbsp;&nbsp;&nbsp; i — номер строки, j — номер столбца
+          </div>
+          <div class="example-box">
+            <h4>Сложение матриц</h4>
+            <p>C = A + B, где cᵢⱼ = aᵢⱼ + bᵢⱼ</p>
+            <div class="math-block">
+              A = [[1, 2], [3, 4]] &nbsp;&nbsp;&nbsp; B = [[5, 6], [7, 8]] → A + B = [[6, 8], [10, 12]]
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Умножение матрицы на число</h4>
+            <p>k·A = [k·aᵢⱼ]</p>
+          </div>
+          <div class="example-box">
+            <h4>Умножение матриц</h4>
+            <p>C = A·B, где cᵢⱼ = Σ aᵢₖ·bₖⱼ (количество столбцов A = количество строк B)</p>
+          </div>
+
+          <h2 id="determinants">3. Определитель матрицы</h2>
+          <p>Определитель — скалярное значение, вычисляемое по элементам квадратной матрицы.</p>
+          <div class="math-block">
+            det(A) = |A| &nbsp;&nbsp;&nbsp; Для 2×2: |a b; c d| = ad - bc
+          </div>
+
+          <h2 id="systems">4. Системы линейных уравнений</h2>
+          <p>Решаются методом Гаусса, правилом Крамера или обратной матрицей.</p>
+          <div class="math-block">
+            A·X = B &nbsp;&nbsp;&nbsp; X = A⁻¹·B (если det(A) ≠ 0)
+          </div>
+
+          <h2 id="applications">5. Применение в программировании</h2>
+          <ul>
+            <li><strong>Компьютерная графика:</strong> повороты, масштабирование, перемещение объектов — матричные преобразования.</li>
+            <li><strong>Машинное обучение:</strong> веса нейросети хранятся в матрицах.</li>
+            <li><strong>Криптография:</strong> матрицы используются в шифровании.</li>
+            <li><strong>Игровая разработка:</strong> физика, анимация, камера.</li>
+          </ul>
+
+          <div class="footer-note">
+            <p><strong>Для ИСИП 09.02.07:</strong> линейная алгебра лежит в основе работы с графикой, данными и многими алгоритмами.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="text-align:center;">
+        &copy; 2026 MATH.ISIP. Линейная алгебра для ИСИП 09.02.07.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Математический анализ | ИСИП 09.02.07</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <span class="specialty">Специальность 09.02.07 «Информационные системы и программирование»</span>
+      <span>Математический анализ</span>
+    </div>
+    <div class="nav-wrapper container">
+      <div class="logo"><a href="../../index.html">MATH<span>.ISIP</span></a></div>
+      <nav class="nav-links">
+        <a href="../../index.html">Главная</a>
+        <a href="../grades/index.html">Школьный курс</a>
+        <a href="index.html">Высшая математика</a>
+        <a href="discrete-math.html">Дискретная математика</a>
+        <a href="linear-algebra.html">Линейная алгебра</a>
+        <a href="calculus.html">Математический анализ</a>
+        <a href="probability.html">Теория вероятностей</a>
+        <a href="logic.html">Математическая логика</a>
+      </nav>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="lesson-header">
+        <h1>Математический анализ (база)</h1>
+        <div class="lesson-meta">
+          <span>Высшая математика</span>
+          <span>Пределы, производные, интегралы</span>
+          <span>ИСИП 09.02.07</span>
+        </div>
+      </div>
+
+      <div class="lesson-content">
+        <aside class="sidebar">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#limits" class="active">Пределы</a></li>
+            <li><a href="#derivatives">Производные</a></li>
+            <li><a href="#integrals">Интегралы</a></li>
+            <li><a href="#applications">Применение в ИТ</a></li>
+          </ul>
+        </aside>
+
+        <div class="main-lesson">
+          <h2 id="limits">1. Предел функции</h2>
+          <p>Предел описывает поведение функции, когда аргумент aproximируется к некоторому значению.</p>
+          <div class="math-block">
+            lim (x→c) f(x) = L &nbsp;&nbsp;&nbsp; «при склонении x к c функция f(x) стремится к L»
+          </div>
+          <div class="theorem-box">
+            <h4>Замечательные пределы</h4>
+            <div class="math-block">
+              lim (x→0) sin(x)/x = 1 &nbsp;&nbsp;&nbsp; lim (x→∞) (1 + 1/x)ˣ = e
+            </div>
+          </div>
+
+          <h2 id="derivatives">2. Производная</h2>
+          <p>Производная показывает скорость изменения функции в точке. Геометрически — угол наклона касательной.</p>
+          <div class="math-block">
+            f'(x) = lim (h→0) (f(x+h) - f(x)) / h &nbsp;&nbsp;&nbsp; y' = dy/dx
+          </div>
+          <div class="example-box">
+            <h4>Таблица производных</h4>
+            <div class="math-block">
+              (c)' = 0 &nbsp;&nbsp;&nbsp; (xⁿ)' = n·xⁿ⁻¹ &nbsp;&nbsp;&nbsp; (sin x)' = cos x &nbsp;&nbsp;&nbsp; (cos x)' = -sin x &nbsp;&nbsp;&nbsp; (eˣ)' = eˣ &nbsp;&nbsp;&nbsp; (ln x)' = 1/x
+            </div>
+          </div>
+          <div class="theorem-box">
+            <h4>Правила дифференцирования</h4>
+            <div class="math-block">
+                            (u·v)' = u'·v + u·v' &nbsp;&nbsp;&nbsp; (u/v)' = (u'·v - u·v') / v² &nbsp;&nbsp;&nbsp; (f(g(x)))' = f'(g(x))·g'(x)
+            </div>
+          </div>
+
+          <h2 id="integrals">3. Интеграл</h2>
+          <p>Интеграл — обратная к дифференцированию операция. Находит площадь под кривой.</p>
+          <div class="math-block">
+            ∫ f(x) dx = F(x) + C &nbsp;&nbsp;&nbsp; где F'(x) = f(x)
+          </div>
+          <div class="example-box">
+            <h4>Таблица интегралов</h4>
+            <div class="math-block">
+              ∫ dx = x + C &nbsp;&nbsp;&nbsp; ∫ xⁿ dx = xⁿ⁺¹/(n+1) + C &nbsp;&nbsp;&nbsp; ∫ (1/x) dx = ln|x| + C &nbsp;&nbsp;&nbsp; ∫ eˣ dx = eˣ + C
+            </div>
+          </div>
+
+          <h2 id="applications">4. Зачем анализ программисту</h2>
+          <ul>
+            <li><strong>Оптимизация:</strong> поиск экстремумов (максимума/минимума) через производную используется в обучении нейросетей и подборе параметров.</li>
+            <li><strong>Моделирование:</strong> дифференциальные уравнения описывают процессы в физике, биологии, экономике.</li>
+            <li><strong>Обработка сигналов:</strong> интегралы и преобразование Фурье в аудио и видеокодеках.</li>
+            <li><strong>Машинное обучение:</strong> градиентный спуск основан на производных.</li>
+          </ul>
+
+          <div class="footer-note">
+            <p><strong>Для ИСИП 09.02.07:</strong> базовое понимание пределов и производных поможет в изучении алгоритмов оптимизации и анализа данных.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="text-align:center;">
+        &copy; 2026 MATH.ISIP. Математический анализ для ИСИП 09.02.07.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

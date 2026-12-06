@@ -1,0 +1,301 @@
+/* ==========================================================================
+   Practice Styles — Math Course ISIP 09.02.07
+   ========================================================================== */
+
+.practice-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+}
+
+.practice-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.practice-meta {
+  color: #64748b;
+  font-size: 0.95rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #475569;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.filter-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.level-badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-left: 0.5rem;
+}
+
+.level-1 { background: #dcfce7; color: #166534; }
+.level-2 { background: #bfdbfe; color: #1d4ed8; }
+.level-3 { background: #fef3c7; color: #92400e; }
+.level-4 { background: #fecaca; color: #991b1b; }
+.level-5 { background: #e2e8f0; color: #475569; }
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+.task-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: box-shadow 0.2s;
+}
+
+.task-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.task-topic {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.task-text {
+  font-size: 1.05rem;
+  color: #1f2937;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.task-math {
+  font-family: 'Courier New', Courier, monospace;
+  background: #eef2ff;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border-left: 4px solid #2563eb;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #1e3a8a;
+  overflow-x: auto;
+}
+
+.task-answer-area {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.task-input {
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 140px;
+  text-align: center;
+}
+
+.task-input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.btn-check {
+  padding: 0.5rem 1rem;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.btn-check:hover {
+  background: #1d4ed8;
+}
+
+.btn-check:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.feedback {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: none;
+}
+
+.feedback.correct {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+  display: block;
+}
+
+.feedback.wrong {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+  display: block;
+}
+
+.solution {
+  margin-top: 0.75rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  display: none;
+  animation: slideDown 0.3s ease;
+}
+
+.solution.show {
+  display: block;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.solution h4 {
+  color: #0f172a;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.solution .math-block {
+  margin: 0.5rem 0;
+}
+
+.btn-show-solution {
+  padding: 0.4rem 0.8rem;
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  align-self: flex-start;
+}
+
+.btn-show-solution:hover {
+  background: #e2e8f0;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.stats-item {
+  text-align: center;
+}
+
+.stats-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #2563eb;
+  display: block;
+}
+
+.stats-label {
+  font-size: 0.8rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn-reset {
+  padding: 0.6rem 1.2rem;
+  background: transparent;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-reset:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #64748b;
+}
+
+.empty-state h3 {
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .practice-grid {
+    grid-template-columns: 1fr;
+  }
+  .stats-bar {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+}

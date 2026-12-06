@@ -1,0 +1,8 @@
+/**
+ * @fileoverview dragscroll - scroll area by dragging
+ * @version 0.0.8
+ * 
+ * @license MIT, see http://github.com/asvd/dragscroll
+ * @copyright 2015 asvd <heliosframework@gmail.com> 
+ */
+!function(e,t){"function"==typeof define&&define.amd?define(["exports"],t):"undefined"!=typeof exports?t(exports):t(e.dragscroll={})}(this,(function(e){var t,n,o=window,r=document,a=[],s=function(e,s){for(e=0;e<a.length;)(s=(s=a[e++]).container||s).removeEventListener("mousedown",s.md,0),o.removeEventListener("mouseup",s.mu,0),o.removeEventListener("mousemove",s.mm,0);var d=function(e,a,s,d,l,i){(i=e.container||e).addEventListener("mousedown",i.md=function(t){var n=t.target.tagName.toLowerCase();"input"===n||"textarea"===n||$(t.target).hasClass("nochilddrag")||$(t.target).parents(".nochilddrag").length||(e.hasAttribute("nochilddrag")||"input"===n||"textarea"===n||$(t.target).hasClass("nochilddrag"))&&t.keyCode!==zcore.VK_RETURN&&t.keyCode!==zcore.VK_PAGEDOWN&&t.keyCode!==zcore.VK_PAGEUP&&r.elementFromPoint(t.pageX,t.pageY)!=i||(d=1,a=t.clientX,s=t.clientY,t.preventDefault())},0),o.addEventListener("mouseup",i.mu=function(){d=0},0),o.addEventListener("mousemove",i.mm=function(o){d&&((l=e.scroller||e).scrollLeft-=t=-a+(a=o.clientX),l.scrollTop-=n=-s+(s=o.clientY),e===r.body&&((l=r.documentElement).scrollLeft-=t,l.scrollTop-=n))},0)};for(a=[].slice.call(r.getElementsByClassName("dragscroll")),e=0;e<a.length;)d(a[e++])};"complete"==r.readyState?s():o.addEventListener("load",s,0),e.reset=s}));

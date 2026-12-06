@@ -1,0 +1,27 @@
+/* jshint -W098 */
+/* jshint -W104 */
+/* jshint -W108 */
+/* jshint -W117 */
+/* jshint -W119 */
+
+document.addEventListener("click", (event) => {
+	const path = event.composedPath();
+	const toggler = path.find((element) => element.classList?.contains("quotes__item__text__toggler"));
+
+	toggler?.classList.add("is-active");
+});
+
+document.addEventListener("input", (event) => {
+	const input = event.target;
+
+	if (input.classList.contains("js-qitem-quote_text") || input.id == "quotation-text") {
+		const counter = input.parentElement.querySelector(".quote__count");
+		const counterCurrent = counter.querySelector(".quote__count__current");
+		const currentLength = input.value.length;
+		const maxLength = +counter.querySelector(".quote__count__max").innerText;
+
+		counterCurrent.innerText = currentLength;
+
+		counter.classList.toggle("is-invalid", currentLength > maxLength);
+	}
+});
